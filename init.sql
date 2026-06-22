@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS urls (
+    short_code VARCHAR(6) PRIMARY KEY,
+    long_url   TEXT NOT NULL UNIQUE
+);
